@@ -1,0 +1,61 @@
+body {
+    background-color: black;
+    color: #05e025;
+    font-family: Arial, sans-serif;
+    text-align: center;    
+    margin: 0;
+    padding: 40px 10px;
+}
+
+h1 {
+    font-family: "Press Start 2P", cursive;
+    color: #05e025;
+    margin-bottom: 30px;
+}
+
+p {
+    font-family: "Press Start 2P", cursive;
+    color: #05e025;
+    margin-bottom: 20px;
+}
+
+.lobfreund-bild {
+    display: block;
+    margin: 20px auto;
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid #05e025;
+
+    animation: slide-left-right 3s infinite ease-in-out; }
+
+
+
+.paypal-button {
+    display: inline-block;               
+    padding: 10px 20px;
+    background-color: #0070ba;
+    color: rgb(255, 4, 192);
+    text-decoration: none;
+    border-radius: 4px;
+    font-family: "Press Start 2P", cursive;
+    font-size: 12px;
+}
+
+.paypal-button:hover {
+    background-color: #005a94;
+}
+
+/* Teil der animation*/
+@keyframes slide-left-right {
+    0% {
+        transform: translateX(-30px);
+    }
+    50% {
+        transform: translateX(30px);
+    }
+    100% {
+        transform: translateX(-30px);
+    }
+}
